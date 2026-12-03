@@ -1,0 +1,3 @@
+[submodule "adt"]
+	path = adt
+	url = https://github.com/iwnlcern/agentic-dev-team-skills.git
