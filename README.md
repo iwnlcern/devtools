@@ -20,5 +20,5 @@ Each tool has its own README with install steps.
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE).
-`adt` carries its own license and notices.
+Everything hosted in this repo is MIT, see [LICENSE](LICENSE).
+Submodules (`adt`) are links to other repositories, not copies, and are licensed independently by their own repos (`adt` is Apache-2.0).
