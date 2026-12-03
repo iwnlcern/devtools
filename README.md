@@ -1,10 +1,10 @@
 # devtools
 
-Small tools I use day to day for working with coding agents (Claude Code, Codex) on macOS.
+Small tools I use day to day for working with coding agents (Claude Code, Codex).
 
 | Tool | What it does |
 |---|---|
-| [`iterm-park`](iterm-park/) | `park` closes iTerm2 windows full of Claude Code / Codex sessions after recording them; `unpark` rebuilds the windows, tabs and split panes and resumes every session. |
+| [`agent-park`](agent-park/) | `park` closes terminal windows (iTerm2 on macOS) or sessions (zellij on Linux) full of Claude Code / Codex agents after recording them; `unpark` brings them back with every agent resumed. |
 | [`adt`](adt/) | [agentic dev team skills](https://github.com/iwnlcern/agentic-dev-team-skills): a kit of skills for running software work as a team of agents (paired planner/implementer roles, orchestrator coordination, relay-based handoffs). Included as a git submodule; develop it in its own repo. |
 
 ## Getting it

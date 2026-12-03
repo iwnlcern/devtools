@@ -1,0 +1,29 @@
+[project]
+name = "agent-park"
+version = "0.2.0"
+description = "Close terminal windows or sessions full of Claude Code / Codex agents, and bring them back resumed."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["iterm2>=2.7; sys_platform == 'darwin'"]
+
+[project.scripts]
+park = "agent_park.cli:park"
+unpark = "agent_park.cli:unpark"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "PL", "ASYNC"]
+ignore = ["PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLR2004", "PLC0415"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
